@@ -1,2 +1,1 @@
-
-![smartgym(1)](https://github.com/user-attachments/assets/180df253-0836-4b9f-9433-9b09785c6863)
+![smartgym(2)](https://github.com/user-attachments/assets/9a64a8d5-ef80-4416-ad8d-bbb61b69986f)
