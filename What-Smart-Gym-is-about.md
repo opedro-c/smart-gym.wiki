@@ -8,4 +8,6 @@ THAT'S WHERE SMART GYM SOLVES YOUR PROBLEMS!! You won't even the need the effort
 
 - Keep track of your advances on the gym (weight lifted, number of series and repetitions on each equipment) with beautiful charts
 - See which equipment is available on your gym at real time
--   
+- Receive personalized suggestion to boost your advances on the gym
+- All of this will be protected with your individual login
+
