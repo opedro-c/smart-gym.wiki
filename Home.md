@@ -15,8 +15,14 @@ THAT'S WHERE SMART GYM SOLVES YOUR PROBLEMS!! You won't even the need the effort
 
 ## Hardware
 
-**Switch:** This will be used to identify when the user lifts the equipment weight
-**Seven Segment Displays:** To show the user on the equipment the number of series, repetitions and the amount of time spent on each series.
-**Micro-controller:** Will be used to count the number of series, repetitions, read the weight lifted, send the data to the cloud and interact with the seven segment displays.
-**Single Board Computer:**
+- **Switch:** Identifies when the user lifts or releases the equipment weight.
+- **Seven Segment Displays:** Displays the user on the equipment the number of series, repetitions and the amount of time spent on each series.
+- **Micro-controller:** Runs the firmware code.
+- **Single Board Computer:** Runs an in locus service on the gym
+- **Resistors**
 
+## Software
+
+- **Micro-controller firmware**: Counts the number of series, repetitions, read the weight lifted, send the data to the gym service and interact with the seven segment displays.
+- **Gym Service**: The Gym Service validates user membership, collects and verifies workout data from machines for cloud storage, synchronizes RFID data for accurate tracking, and implements a circuit breaker to manage system failures and ensure smooth operations.
+- **Cloud service**: The Cloud Service enables user registration and authentication via email or third-party services, tracks gym equipment usage and progress, provides soft real-time equipment availability, offers personalized insights and analytics on user performance, and sends notifications for improvements or equipment status updates.
