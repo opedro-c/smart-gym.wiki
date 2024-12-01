@@ -18,7 +18,7 @@ THAT'S WHERE SMART GYM SOLVES YOUR PROBLEMS!! You won't even the need the effort
 - **Switch:** Identifies when the user lifts or releases the equipment weight.
 - **Seven Segment Displays:** Displays the user on the equipment the number of series, repetitions and the amount of time spent on each series.
 - **Micro-controller:** Runs the firmware code.
-- **Single Board Computer:** Runs an in locus service on the gym
+- **Single Board Computer:** Runs an in locus service on the gym.
 - **Resistors**
 
 ## Software
