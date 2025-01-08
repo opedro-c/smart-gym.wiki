@@ -17,4 +17,6 @@ It store the current status of all machines in gym. It does not have any databas
 
 # Machine Firmware
 It the esp32, so it has a RFID sensor
-* Listen for RFID sensor for a new card. If it get someone it calls the Core Service to get the user_id of that RFID (If the relation does not exist some red led or buffer active to notify user about it). With the user_id
+* Listen for RFID sensor for a new card. If it get someone it calls the Core Service to get the user_id of that RFID (If the relation does not exist some red led or buffer active to notify user about it)
+* With the user_id stored after last step, it wait for new workout sensor, if some sensor active it sends to online MQTT with "user_id" (from RFID) and "origin_id" (from machine configuration in SPIFS)
+* When some Timeout is reached, it send to online MQTT a update about its current state.
